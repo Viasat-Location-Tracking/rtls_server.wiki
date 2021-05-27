@@ -4,7 +4,7 @@ This project is built on the following stack (from front to back):
 * Daphne (web server)
 * Django
   * Whitenoise
-  * Channels
+  * Channels (ish, see below)
 * PostgreSQL
 
 ## Bootstrap, Chart.JS, jQuery
