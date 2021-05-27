@@ -8,7 +8,7 @@ For the RTLS Senior Project 2021 documentation.
 Table of Contents:
 * Document locations
 * Problem at Viasat
-* [Overall project architecture](Overall Project Architecture)
+[Overall project architecture](Overall Project Architecture)
 * Quuppa Basics
 * Web server setup
 * Metrics and Calculations
