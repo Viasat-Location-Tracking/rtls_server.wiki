@@ -8,7 +8,8 @@ For the RTLS Senior Project 2021 documentation.
 Table of Contents:
 * Document locations
 * Problem at Viasat
-* [[Overall Project Architecture]]
+* Project Structure
+  * [[Overall Project Architecture]]
   * [[System Services]]
 * Django
   * [[Django Request and Response Overview]]
