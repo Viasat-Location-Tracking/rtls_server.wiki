@@ -13,6 +13,7 @@ Table of Contents:
 * Django
   * [[Django Request and Response Overview]]
   * [[Django Templates]]
+  * [[Django Models]]
 * Quuppa Basics
 * Web server setup
 * Metrics and Calculations
