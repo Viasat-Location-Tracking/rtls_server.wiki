@@ -15,7 +15,7 @@ At the time of writing, there are two pieces of this project that are set up as 
 ## Daphne server (rtls-daphne)
 **Service file location:** `/etc/system/system/rtls-daphne.service`
 
-Daphne runs as a system service since we always want the production server to be running. (If Daphne goes down, any attempted connections to quuppartls.ime.calpoly.edu will time out.)
+Daphne runs as a system service since we always want the production web server to be running. (If Daphne goes down, any attempted connections to quuppartls.ime.calpoly.edu will time out.)
 
 ## UDP-to-Postgres transfer service (rtls-udptransfer)
 **Service file location:** `/etc/systemd/system/rtls-udptransfer.service`
