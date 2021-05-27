@@ -10,6 +10,9 @@ Table of Contents:
 * Problem at Viasat
 * [[Overall Project Architecture]]
   * [[System Services]]
+* Django
+  * [[Django Request-Reponse Overview]]
+  * [[Django Templates]]
 * Quuppa Basics
 * Web server setup
 * Metrics and Calculations
