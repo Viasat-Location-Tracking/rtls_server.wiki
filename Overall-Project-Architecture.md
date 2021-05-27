@@ -6,13 +6,14 @@ This project is built on the following stack (from front to back):
   * Channels (ish, see below)
 * PostgreSQL
 
-# Bootstrap
+# Bootstrap, Chart.JS, and jQuery
+## Bootstrap
 Bootstrap is a very popular front-end framework built on top of jQuery and vanilla HTML/CSS/JavaScript. It makes styling elements and managing layout much easier. Documentation is available at https://getbootstrap.com/docs/5.0/getting-started/introduction/
 
-# Chart.JS
+## Chart.JS
 Chart.JS is a JavaScript plugin that makes it very easy to make beautiful graphs. This is how the map works. It's just a scatter plot with the floor plan inserted as a background image using CSS. Documentation is available at https://www.chartjs.org/docs/latest/
 
-# jQuery
+## jQuery
 jQuery is incredible useful when selecting HTML elements (DOM elements) (`$("#foo")`), as well as for AJAX functions (`$.ajax({...});`), event handlers (`$("#foo").click(doSomething);`), and a lot more. I believe Bootstrap is dependent on jQuery as well. Documentation is available at https://api.jquery.com/
 
 # Daphne
