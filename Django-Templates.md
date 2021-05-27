@@ -156,7 +156,7 @@ If we want to make a table describing the state of each of our workstations, we 
         <tbody>
             {% for workstation in workstations %}
             <tr>
-                <td>{{ workstation.name }}</td>
+                <td>{{ workstation }}</td>
                 <td>{{ workstation.status }}</td>
                 <td>{{ workstation.time_online }}</td>
                 <td>{{ workstation.problems }}</td>
