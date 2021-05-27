@@ -17,6 +17,8 @@ At the time of writing, there are two pieces of this project that are set up as 
 
 Daphne runs as a system service since we always want the production web server to be running. (If Daphne goes down, any attempted connections to quuppartls.ime.calpoly.edu will time out.)
 
+**Note:** In our experience, it seems that if you change HTML template files, the changes will be reflected in the browser as soon as you save them and reload the page. However, for Python changes to take effect, you must restart Daphne using `sudo systemctl restart rtls-daphne`. I don't know why this is, but it seems to be the way it works.
+
 ## UDP-to-Postgres transfer service (rtls-udptransfer)
 **Service file location:** `/etc/systemd/system/rtls-udptransfer.service`
 
