@@ -5,7 +5,7 @@ For the RTLS Senior Project 2021 documentation.
 !!! Both what has been done and what needs to be done as next steps !!!
 
 
-Table of Contents:
+# Table of Contents:
 * Document locations
 * Problem at Viasat
 * Project Structure
