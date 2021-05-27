@@ -11,7 +11,7 @@ Table of Contents:
 * [[Overall Project Architecture]]
   * [[System Services]]
 * Django
-  * [[Django Request-Reponse Overview]]
+  * [[Django Request and Reponse Overview]]
   * [[Django Templates]]
 * Quuppa Basics
 * Web server setup
