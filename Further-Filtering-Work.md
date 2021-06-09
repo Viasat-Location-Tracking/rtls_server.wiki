@@ -1,0 +1,7 @@
+This page is meant to point future developers in the right direction while refining the filtering and correction algorithms.
+I found it especially difficult to determine the best course of action when trying to overcome the excessive jitter and inaccuracies of the Quuppa system. Hopefully I can save you some time.
+
+The QPE itself has basic Kalman filtering (directional movement smoothing) and smoothing algorithms that you can enable in the Site Planner. Initially, we planned on making a compound Kalman/Markov algorithm that would handle basic movement filtering and edge decisions at the same time. At some point, it became apparent that jitter is more troublesome while (relatively) stationary, and re-implementing the Kalman filters was unnecessary. The QPE's smoothing algorithm, however, is still largely useless.
+
+Our current implementation simply receives the (Kalman filtered) UDP packets, applies some edge decision-making, and pushes it into the database.
+The decision-making algorithm is a relatively simple, and based on markov chains. It is currently working only on the zones, but can be adapted for use on paths as well if needed (though I think the zones will only ever have one path in them anyways). The initial transition/emission matrices are basically placeholders, and you'll have to figure out the optimal values yourself.
