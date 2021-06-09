@@ -22,4 +22,4 @@ Daphne runs as a system service since we always want the production web server t
 ## UDP-to-Postgres transfer service (rtls-udptransfer)
 **Service file location:** `/etc/systemd/system/rtls-udptransfer.service`
 
-This is a Python script that reads in data from the Quuppa UDP stream, filters it (not yet implemented), and writes it to the `webapp_datapoint` table in the Postgres database. We want this to run all the time, since if it stops running, no new data enters the database, and the web app will stop working correctly.
+This is a Python script that reads in filtered data from the Quuppa UDP stream, performs some edge zone/track decision making, and writes it to the `webapp_datapoint` table in the Postgres database. We want this to run all the time, since if it stops running, no new data enters the database, and the web app will stop working correctly.
