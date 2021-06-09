@@ -1,0 +1,6 @@
+The UDP to Database Transfer program is a python file run as a system service. It reads UDP data from the QPE, massages it, and pushes it into the postgres database. The Django service intermittently reads recently pushed postgres data and updates the map's tag positions.
+The UDP listener is handled by Twister. Using Twister for this purpose (as opposed to a basic socket library) is not particularly necessary at the point in the project, but could become necessary as it continues. 
+
+Initially, we attempted to integrate the UDP listener into the Django framework as an event driven service. Django's new-ish async capabilities and the experimental Django Channels seemed to allow for this, but Channels' UDP capabilities are not truly usable without further development. There are some other options (pure async and Django signals, twister, celery, etc) that may allow for this, but were not examined closely.
+
+The current system (separated listeners and intermittent Django database pulls) has proved to be adequate. Once Channels' UDP capabilities are more developed, integrating the listener and Django into an event-driven service would be an excellent task for future development. 
