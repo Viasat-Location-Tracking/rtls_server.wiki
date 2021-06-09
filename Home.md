@@ -18,4 +18,6 @@ For the RTLS Senior Project 2021 documentation.
 * Quuppa Basics
 * Web server setup
 * Metrics and Calculations
+* Further Development and Explanations
+  * [[Further Filtering]]
 * [[Previous Team Members]] (contact info for past team members)
