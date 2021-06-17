@@ -3,8 +3,8 @@ In trying to write this documentation, I have come to realize that it's impossib
 Team | Name | Areas Worked On | Major | Phone | Email
 -----|------|-----------------|-------|-------|------
 2020-2021 | Dylan Moreland | System services, mainline page, <br>overall Bootstrap design, project management | Industrial Engineering | (650) 793-5217 | dylan.c.moreland@gmail.com
-2020-2021 | Trevor Howell | Executive page | Industrial Engineering | (858)652-2672| john.takiff@gmail.com
-2020-2021 | John Takiff | Manager page, tag assignment page | Industrial Engineering | |
+2020-2021 | Trevor Howell | Executive page | Industrial Engineering | | 
+2020-2021 | John Takiff | Manager page, tag assignment page | Industrial Engineering | (858)652-2672| john.takiff@gmail.com
 2020-2021 | Theo Fritz | Clinic page, database design | Computer Engineering | |
 2020-2021 | Patrick Dillon | Database design | Computer Science | |
 2020-2021 | William McIntyre | Database design, UDP transfer, edge decision making | Computer Science | | wkmcinty@gmail.com
