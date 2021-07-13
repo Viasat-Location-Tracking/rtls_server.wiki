@@ -6,7 +6,7 @@ For the RTLS Senior Project 2021 documentation.
 
 
 # Table of Contents:
-* Document locations
+* [[Document locations]]
 * [[Problem at Viasat]]
 * Project Structure
   * [[Overall Project Architecture]]
