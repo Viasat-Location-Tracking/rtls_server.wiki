@@ -43,6 +43,7 @@ This document also includes the headers for the clinic table.
 Having a record like this saved us multiple times. When we ran into problem with the administration, we had a record of when we finished certain documents. When we had busy weeks, we could look back at what we were doing to regain momentum. When we had questions for our sponsor, they were written down so nobody forgot to ask something. 
 
 ## Lab Layout Drawings
-
+The lab layout drawings were created in Vectorworks (you can get a free educational license) and are fairly accurate. The wall dimensions were measured with a laser tape measure and the position of the conveyor is fairly accurate but was measure with a normal tape measure. There shouldn't be much you need to change with this but the original files are in the drive if dimensions are needed. 
+*The conveyor measurements were taken before Dawson started his project, though I don't believe they changed significantly
 
 (Written by John Takiff)
