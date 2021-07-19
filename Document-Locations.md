@@ -16,7 +16,7 @@ Drive was where we stored most of our documents that we created and the meeting 
 * Presentations
 * Final Report
 * Class Deliverables 
-* Lab layout Drawings*
+* [Lab layout Drawings](https://github.com/Viasat-Location-Tracking/rtls_server/wiki/Document-Locations#lab-layout-drawings)*
 * Recorded Meetings
 
 *More information below
