@@ -15,7 +15,7 @@ For the RTLS Senior Project 2021 documentation.
   * [[Django Request and Response Overview]]
   * [[Django Templates]]
   * [[Django Models]]
-* Quuppa Basics
+* [[Quuppa Basics]]
 * Web server setup
 * Metrics and Calculations
 * Further Development and Explanations
