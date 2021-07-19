@@ -9,10 +9,10 @@ These documents are designed to provide an overview of what has been built and d
 [Link to Drive](https://drive.google.com/drive/folders/1dxzLsGOuxGasvajfKxMPU7GTJFouZFXh?usp=sharing)
 
 Drive was where we stored most of our documents that we created and the meeting minutes we took. Here's a mostly complete list of what is there:
-* Flowcharts*
-* Wireframes*
+* [Flowcharts](https://github.com/Viasat-Location-Tracking/rtls_server/wiki/Document-Locations#flowcharts)*
+* [Wireframes](https://github.com/Viasat-Location-Tracking/rtls_server/wiki/Document-Locations#wireframes)*
 * [Metrics and Calculations](https://github.com/Viasat-Location-Tracking/rtls_server/wiki/Document-Locations#metrics-and-calculations)*
-* Progress Reports/Meeting Minutes
+* [Progress Reports/Meeting Minutes](https://github.com/Viasat-Location-Tracking/rtls_server/wiki/Document-Locations#metrics-and-calculations)
 * Presentations
 * Final Report
 * Class Deliverables 
