@@ -11,7 +11,7 @@ These documents are designed to provide an overview of what has been built and d
 Drive was where we stored most of our documents that we created and the meeting minutes we took. Here's a mostly complete list of what is there:
 * Flowcharts*
 * Wireframes*
-* [[Metrics and Calculations]]*
+* [Metrics and Calculations](https://github.com/Viasat-Location-Tracking/rtls_server/wiki/Document-Locations#metrics-and-calculations)*
 * Progress Reports/Meeting Minutes
 * Presentations
 * Final Report
