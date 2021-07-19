@@ -2,6 +2,8 @@
 
 Viasat builds aircraft radios such as the one seen above at their facility in Carlsbad, CA. As the continuous improvement system for the facility was being developed, they elected to install a Quuppa RTLS system. Their team developed a basic web application that displayed the position of the tags and a simple tag assignment page. 
 
+
+## 3 Goals of the Project
 Our challenge is to develop a custom system that uses the Quuppa RTLS data to calculate certain metrics to grade the process and how it is performing. To accomplish this, we were given 3 goals:
 * Figure out how to extract data and interface with Solumnia
 * Figure out system for confirming move transactions
@@ -15,3 +17,6 @@ With these goals and the current state in mind, we created our academic problem 
 
 
 "Viasat is lacking effective inventory tracking. They are losing track of inventory and spending a lot of time locating this lost inventory, which causes logistical issues."
+
+
+(Written by John Takiff)
