@@ -30,6 +30,8 @@ There will be lots of documents created throughout the process and we recommend 
 ## Flowcharts
 The flowcharts were created in Visio. The most recent revision is 3. There are 2 "Website Design Ideas Flowcharts". Flowchart 1 was our original idea to organize the website. It focuses more on the deliverables and features of the website. Its a good guide for development but not the best for how the design of the site should be. Flowchart 2 was a revision after presenting Flowchart 1. It focuses on the people who will use the system and is a better guide for how the website should be laid out and how it should function. The 3 categories (performance, Quality, and Move) seen are for grouping similar features. This was more for presenting the flowchart rather than how the website should be organized. This flowchart is where the different tabs come from on the website. 
 
+There is also a data flow diagram in the flowcharts folder. This describes how the data is flowing throughout the different pieces of the web server. It starts with the UDP stream from the QPE and shows the different pages, how the data is stored, and the different pieces that are working to create what the user sees on screen. While this is a fairly detailed document, its more meant for presentations to explain how the system works. 
+
 ## Wireframes
 The wireframes were made in Canva (I believe) and show an outline of the different buttons, gauges, and charts of each page. They're a good guide for how the website should be laid out but can be changed if new features immerge. As development continues, it would probably be a good idea to update these. 
 
