@@ -5,3 +5,5 @@ In Riley's Email:
 
 
 You can find out more about Quuppa at the link [here](https://www.quuppa.com/) and read the documentation [here](https://quuppa.com/product-documentation/manuals/q/). Quuppa at its core uses sensors mounted in the ceiling to detect where the active tags are located in a factory environment. It uses its positioning engine to calculate the precise position and can then export the data in a variety of ways such as a UDP stream. Quuppa's software includes some first part tools, such as the Quuppa Data Player, to create some basic visualizations based on the location data it receives. However, these tools are quite limited necessitating the development of our custom solution. 
+
+More basic information can also be found in our Fall quarter presentation, located in the Drive under the archive. 
