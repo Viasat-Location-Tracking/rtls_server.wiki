@@ -8,6 +8,7 @@ This tool is a desktop application that is used to set up the environment that t
 * Calibrating locators with the Q17 Locator
 * Defining tags
 * Configuring the UDP stream
+* Adjust the zones (used in the UDP stream)
 
 The file for the lab should be titled 'PolyGAIT Lab V1 May 2021.quuppaproject'. When you are finished modifying, I believe you need to resubmit the project in order for changes to take effect (Dylan would know). 
 
