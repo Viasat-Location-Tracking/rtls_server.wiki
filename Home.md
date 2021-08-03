@@ -16,9 +16,11 @@ For the RTLS Senior Project 2021 documentation.
   * [[Django Templates]]
   * [[Django Models]]
 * [[Quuppa Basics]]
+  * [[Quuppa Software]]
 * Web server setup
 * Metrics and Calculations
 * Further Development and Explanations
   * [[Filtering]]
   * [[UDP to Database Transfer]]
 * [[Previous Team Members]] (contact info for past team members)
+* [[Remote Access]]
