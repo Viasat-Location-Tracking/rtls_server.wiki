@@ -24,7 +24,7 @@ Drive was where we stored most of our documents that we created and the meeting 
 ## Overview
 There will be lots of documents created throughout the process and we recommend keeping them in the Drive folder both for backup/redundancy reasons and for collaboration reasons. For stuff like charts, we uploaded the Visio/Vectorworks files as well as the PDF/JPG/PNG so anyone could access them even if they didn't have the software installed. We also archived previous quarter's documents to keep it organized. 
 
-### **To be added to the drive, [contact John Takiff](john.takiff@gmail.com)**
+### **To be added to the drive, [contact John Takiff](mailto:john.takiff@gmail.com)**
 
 
 ## Flowcharts
